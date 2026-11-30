@@ -83,7 +83,7 @@ We have organized the examples from "beginner" to "advanced" so you can grow wit
 
 ### 🔗 Ready to build your first agent?
 
-[![Get Framework](https://img.shields.io/badge/🚀_GET_FRAMEWORK-11998E?style=for-the-badge&logoColor=white)](https://share.google/TtoCux0kwn7816Rmj)
+[![Get Framework](https://img.shields.io/badge/🚀_GET_FRAMEWORK-11998E?style=for-the-badge&logoColor=white)](https://share.google/0tn2aP1NDPZMIWupN)
 
 </div>
 
@@ -108,7 +108,7 @@ These numbers are competitive with (and in some cases better than) commercial fr
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/TtoCux0kwn7816Rmj)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/0tn2aP1NDPZMIWupN)
 
 </div>
 
@@ -161,7 +161,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building your agents today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/TtoCux0kwn7816Rmj)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/0tn2aP1NDPZMIWupN)
 
 <sub>Crafted with precision and ❤️ by the Ai Utility Agent Framework community</sub>
 
